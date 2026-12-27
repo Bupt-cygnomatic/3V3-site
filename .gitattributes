@@ -8,3 +8,6 @@
 *.sldasm binary
 *.sldmat binary
 *.png binary
+
+*.pdf binary
+*.dxf binary
